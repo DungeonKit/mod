@@ -1,0 +1,12 @@
+# Spirit Leap menu: titles ("title|<title>") and head item names as the menu shows them ("head|<name>|<owner or ->").
+# source: observed on Hypixel (titles, rank before the name)
+title|Spirit Leap
+title|Teleport to Player
+# synthetic: the head names below (ranks and colour codes as Hypixel writes names), to capture with "Capture: menus"
+head|Steve|Steve
+head|§a[VIP] jeb_|jeb_
+head|§b[MVP§c+§b] Dinnerbone|Dinnerbone
+head|§6[MVP§0++§6] Notch_2|Notch_2
+head|§7Alex|Alex
+head|§cClose|Close
+head||-

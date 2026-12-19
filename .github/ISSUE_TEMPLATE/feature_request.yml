@@ -1,0 +1,19 @@
+name: Feature idea
+description: Something DungeonKit could show you.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: DungeonKit only shows things. Ideas that click, move or type for you can't be added.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: When in a run would it show up, and what would it tell you?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What is hard to notice or keep track of today?

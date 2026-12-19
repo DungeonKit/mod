@@ -1,0 +1,7 @@
+# What the game says when something saves you from a deadly hit. Only you see these lines.
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/visual/MaskTimers.kt: all three wordings, and the one with the symbol
+# synthetic: all colours, the order
+§aYour §r§9Bonzo's Mask §r§asaved your life!
+§aYour §r§9⚚ Bonzo's Mask §r§asaved your life!
+§6Second Wind Activated§r§a! §r§aYour Spirit Mask saved your life!
+§eYour §r§cPhoenix Pet §r§esaved you from certain death!

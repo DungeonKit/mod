@@ -1,0 +1,15 @@
+# Party messages outside a run, in the order of one evening.
+# source: NoammAddons features/impl/dungeon/PartyFinder.kt (class and level) and utils/PartyUtils.kt (all others)
+# synthetic: names, ranks, the colours, and why a party is disbanded
+§dParty Finder §r§f> §r§aAlex §r§ejoined the dungeon group! (§r§bHealer Level 38§r§e)
+§dParty Finder §r§f> §r§6Notch §r§ejoined the dungeon group! (§r§bMage Level 45§r§e)
+§b[MVP§c+§b] jeb_ §ejoined the party.
+§b[MVP§c+§b] jeb_ §ehas disconnected, they have §c5 §eminutes to rejoin before they are removed from the party.
+§b[MVP§c+§b] jeb_ §ehas rejoined.
+§6Notch §ehas left the party.
+§b[MVP§c+§b] jeb_ §ehas been removed from the party.
+§eParty Leader: §b[MVP§c+§b] Steve §a●
+§eParty Members: §7Alex §a● §a[VIP] Dinnerbone §c● 
+§eThe party was transferred to §7Alex §ebecause §b[MVP§c+§b] Steve §eleft
+§7Alex §ehas disbanded the party!
+§cThe party was disbanded because all invites expired and the party was empty.

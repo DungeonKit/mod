@@ -1,0 +1,7 @@
+# A Three Weirdos room. Baxter lies, Hope tells the truth (reward in Hope's chest), Ardis lies.
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/dungeon/solvers/puzzles/ThreeWeirdosSolver.kt: the three statements
+# synthetic: the names, the PUZZLE SOLVED line and all colours
+§e[NPC] §cBaxter§f: One of us is telling the truth!
+§e[NPC] §cHope§f: The reward is not in my chest!
+§e[NPC] §cArdis§f: Hope is telling the truth.
+§a§lPUZZLE SOLVED! §r§bSteve §r§ewasn't fooled by §r§cHope§r§e! §r§4G§r§co§r§6o§r§ed§r§a §r§2j§r§bo§r§3b§r§5!

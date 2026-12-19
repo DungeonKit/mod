@@ -1,0 +1,7 @@
+# The boss lines that start a wait of known length, in the order of their floors: Livid's welcome (F5), Maxor's first line and Storm's last (F7).
+# source: NoammAddons LividSolver.kt (Livid's line, 340 ticks) and floor7/TickTimers.kt (Maxor's line, 83 ticks; Storm's line);
+# source: observed on Hypixel (Goldor's first line 62 ticks after Storm's)
+# synthetic: the colours (as the floor 7 lines in chat_run.txt)
+§c[BOSS] Livid§r§f: Welcome, you've arrived right on time. I am Livid, the Master of Shadows.
+§c[BOSS] Maxor§r§f: WELL! WELL! WELL! LOOK WHO'S HERE!
+§c[BOSS] Storm§r§f: I should have known that I stood no chance.

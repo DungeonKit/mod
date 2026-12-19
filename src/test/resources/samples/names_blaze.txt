@@ -1,0 +1,13 @@
+# Higher or Lower blaze name tags. Each line: the raw name tag, a tab, then the expected max health (or "none" when it must not parse).
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/dungeon/solvers/puzzles/BlazeSolver.kt: level, name, current/max with commas, heart
+# synthetic: the colours, and the tags with k, M or a single number
+§8[§7Lv15§8] §cBlaze §a1,234§f/§a1,234§c❤	1234
+§8[§7Lv15§8] §cBlaze §e612§f/§a1,234§c❤	1234
+§8[§7Lv12§8] §cBlaze §a900§c❤	900
+§8[§7Lv20§8] §cBlaze §a1.5k§f/§a1.5k§c❤	1500
+§8[§7Lv20§8] §c✯ Blaze §a2M§f/§a2M§c❤	2000000
+[Lv15] Blaze 25,000/25,000❤	25000
+§8[§7Lv15§8] §cZombie §a1,234§f/§a1,234§c❤	none
+§cBlaze	none
+§8[§7Lv15§8] §cBlaze §aabc§f/§a1,234§c❤	none
+§8[§7Lv15§8] §cBlaze §a0§f/§a0§c❤	none

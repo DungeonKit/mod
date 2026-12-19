@@ -1,0 +1,11 @@
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/dungeon/solvers/LividSolver.kt (lividMap)
+# The wool in the F5 boss's ceiling and the player name of the real Livid, one pair per line.
+green_wool	Frog Livid
+purple_wool	Purple Livid
+gray_wool	Doctor Livid
+blue_wool	Scream Livid
+lime_wool	Smile Livid
+red_wool	Hockey Livid
+magenta_wool	Crossed Livid
+yellow_wool	Arcade Livid
+white_wool	Vendetta Livid

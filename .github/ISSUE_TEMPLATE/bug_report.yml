@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in DungeonKit is wrong, missing or crashes the game.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: The floor and the moment, for example "F7 boss, second terminal section" or "lobby before the run".
+  - type: input
+    id: version
+    attributes:
+      label: DungeonKit version
+      description: The number in the jar's name, for example 0.1.0.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods
+      description: The other mods in your mods folder, if you know them.
+  - type: textarea
+    id: log
+    attributes:
+      label: Game log
+      description: >
+        Drag `.minecraft/logs/latest.log` here, or paste the part around the problem. If it is about something DungeonKit read
+        wrong from Hypixel, turn on Debug logging in /dk first and play until it happens again.
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots
+      description: Optional. Drag pictures here.

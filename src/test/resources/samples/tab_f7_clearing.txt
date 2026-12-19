@@ -1,0 +1,27 @@
+# Dungeon tab list columns flattened top to bottom.
+# source: observed on Hypixel: the party rows, with a symbol after the name
+# source: NoammAddons src/main/kotlin/com/github/noamm9/utils/dungeons/DungeonListener.kt: "(DEAD)", the Puzzles count and the puzzle rows
+# source: NoammAddons src/main/kotlin/com/github/noamm9/utils/dungeons/map/handlers/ScoreTracker.kt: secrets (number and percent), crypts, completed rooms, with colours
+# synthetic: "Team Deaths", "Opened Rooms", Time, the order and the other colours
+§r§b§lParty §r§f(5)§r
+§r§8[§r§9312§r§8] §r§bSteve §r§f(§r§dMage XXXV§r§f)§r
+§r§8[§r§9280§r§8] §r§6Alex ♲ §r§f(§r§dHealer L§r§f)§r
+§r§8[§r§9199§r§8] §r§a[VIP+] Notch ☠ §r§f(§r§dBerserk 42§r§f)§r
+§r§8[§r§9150§r§8] §r§7jeb_ §r§f(§r§cDEAD§r§f)§r
+§r§8[§r§9001§r§8] §r§7Dinnerbone §r§f(§r§dTank§r§f)§r
+§r
+§r§e§lDungeon: §r§7Catacombs§r
+§r Opened Rooms: §r§5 17§r
+§r Completed Rooms: §r§d12§r
+§r Secrets Found: §r§b42§r
+§r Time: §r§603:12§r
+§r
+§r Crypts: §r§63§r
+§r Team Deaths: §r§c1§r
+§r§b§lPuzzles: §r§f(3)§r
+§r Three Weirdos: §r§8[§r§a§l✔§r§8]§r
+§r Quiz: §r§8[§r§c§l✖§r§8]§r
+§r ???: §r§8[§r§6§l✦§r§8]§r
+§r
+§r§e§lSkills: §r§aCatacombs 46: §r§e12.5%§r
+§r Secrets Found: §r§e35.5%§r

@@ -1,0 +1,10 @@
+# M7, the Wither King's phase: sidebar lines naming the dragons that are alive.
+# source: NoammAddons features/impl/floor7/dragons/DragonCheck.kt: a line contains "<Name> Dragon" and a health such as "1.2B" or "640M"
+# synthetic: everything else on the lines (colours, order, the hearts), and the last lines
+§c§lPower Dragon§r §e1.2B§c❤
+§6Flame Dragon §a640M
+§aApex Dragon: §e950k
+§bIce Dragon §c0
+§5Soul Dragon §f12,345,678❤
+§e[M] §bSteve §a20,481§c❤
+§7Dragon §e5M

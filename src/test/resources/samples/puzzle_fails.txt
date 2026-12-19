@@ -1,0 +1,10 @@
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/dungeon/ArchitectDraft.kt (CC0): the three patterns
+# source: observed on Hypixel: the two fail lines
+# synthetic: the player names, the text after the name in the PUZZLE FAIL line (only "PUZZLE FAIL! <name> " is fixed) and the
+# puzzle named in the reset line (taken to be the tab list's name).
+# kind	player or puzzle	line
+fail	Steve	PUZZLE FAIL! Steve was fooled by Hope! Yikes!
+fail	Alex_01	PUZZLE FAIL! Alex_01 killed a Blaze in the wrong order! Yikes!
+quiz	Steve	[STATUE] Oruo the Omniscient: Steve chose the wrong answer! I shall never forget this moment of misrememberance.
+reset	Quiz	You used the Architect's First Draft to reset Quiz!
+reset	Higher Or Lower	You used the Architect's First Draft to reset Higher Or Lower!

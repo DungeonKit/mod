@@ -1,0 +1,12 @@
+# Goldor's phase on floor 7, shortened: three tasks of the first section, its gate, and the end of the fourth.
+# source: NoammAddons src/main/kotlin/com/github/noamm9/utils/dungeons/enums/TerminalSection.kt: the task line (from chat) and "The gate has been destroyed!"
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/floor7/F7Titles.kt: the same lines as subtitles, and "The gate will open in 5 seconds!"
+# source: NoammAddons src/main/kotlin/com/github/noamm9/utils/dungeons/F7Listener.kt: Goldor's first line and "The Core entrance is opening!"
+# synthetic: which task is "activated" and which "completed" (but for the device, I4Helper.kt), the order and all colours
+§4[BOSS] Goldor§r§c: §r§cWho dares trespass into my domain?
+§bSteve§r§a activated a terminal! (§r§c1§r§a/7)
+§6jeb_§r§a completed a device! (§r§c2§r§a/7)
+§bSteve§r§a activated a lever! (§r§c3§r§a/7)
+§aThe gate will open in 5 seconds!
+§aThe gate has been destroyed!
+§aThe Core entrance is opening!

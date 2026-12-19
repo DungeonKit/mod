@@ -1,0 +1,10 @@
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/dungeon/BloodCamp.kt (moveTimes, indexed by floor number)
+# Ticks from the blood door opening until the Watcher's first mobs can be hit, one floor per line. NoammAddons notes: not always accurate.
+E	480
+F1	580
+F2	500
+F3	500
+F4	500
+F5	470
+F6	470
+F7	420

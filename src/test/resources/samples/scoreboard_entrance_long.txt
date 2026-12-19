@@ -1,0 +1,7 @@
+# Entrance with an hour-long timer and the older "Dungeon Cleared" label.
+# source: NoammAddons src/main/kotlin/com/github/noamm9/utils/dungeons/map/handlers/ScoreTracker.kt: hours in the timer
+# synthetic: "Dungeon Cleared" and the rest
+SKYBLOCK CO-OP
+ ⏣ The Catacombs (E)
+Time Elapsed: 1h 02m 05s
+Dungeon Cleared: 100%

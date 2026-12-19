@@ -1,0 +1,8 @@
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/dungeon/Abilities.kt (ultMessages: line, classes, floor)
+# The enraged line also comes as a subtitle: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/floor7/F7Titles.kt (enragedRegex
+# on ClientboundSetSubtitleTextPacket), and as the chat line "⚠ Storm is enraged! ⚠".
+# key	floor number	classes	line
+maxor	7	Healer	⚠ Maxor is enraged! ⚠
+goldor	7	Healer,Tank	[BOSS] Goldor: You have done it, you destroyed the factory...
+sadan	6	Healer,Tank,Archer,Berserk,Mage	[BOSS] Sadan: My giants! Unleashed!
+livid	5	Healer,Tank	[BOSS] Livid: I respect you for making it to here, but I'll be your undoing.

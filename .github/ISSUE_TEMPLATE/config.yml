@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download
+    url: https://github.com/DungeonKit/mod/releases
+    about: The latest version of DungeonKit.

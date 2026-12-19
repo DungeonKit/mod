@@ -1,0 +1,13 @@
+# Maxor's phase on floor 7. Steve and jeb_ each bring one Energy Crystal.
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/floor7/MaxorsCrystals.kt: "picked up an Energy Crystal!"
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/floor7/F7Titles.kt: "1/2 Energy Crystals are now active!", which is a subtitle in the game, not chat
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/visual/RunSplits.kt: the first lines of Maxor and Storm
+# synthetic: "placed an Energy Crystal!" (in neither reference), the order and all colours
+§4[BOSS] Maxor§r§c: §r§cWELL! WELL! WELL! LOOK WHO'S HERE!
+§bSteve §r§apicked up an §r§bEnergy Crystal§r§a!
+§6jeb_ §r§apicked up an §r§bEnergy Crystal§r§a!
+§bSteve §r§aplaced an §r§bEnergy Crystal§r§a!
+§a1/2 Energy Crystals are now active!
+§6jeb_ §r§aplaced an §r§bEnergy Crystal§r§a!
+§a2/2 Energy Crystals are now active!
+§4[BOSS] Storm§r§c: §r§cPathetic Maxor, just like expected.

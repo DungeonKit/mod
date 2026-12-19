@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "package": "dev.dungeonkit.mc.mixin",
+  "plugin": "dev.dungeonkit.mc.MixinReport",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["BossHealthOverlayAccessor", "ClientPacketListenerMixin", "FontManagerMixin", "GuiSetScreenMixin", "TitleScreenMixin",
+             "AbstractWidgetAccessor", "MouseHandlerAccessor", "AbstractButtonMixin", "PlainTextButtonMixin", "PauseScreenMixin",
+             "ContainerBackgroundMixin", "AbstractContainerScreenMixin",
+             "InventoryScreenMixin", "TooltipRenderUtilMixin", "MachineScreenMixin",
+             "ItemCombinerScreenMixin", "AnvilScreenMixin", "EnchantmentScreenMixin",
+             "MerchantScreenMixin", "SmithingScreenMixin",
+             "GrindstoneScreenMixin", "StonecutterScreenMixin",
+             "ScreenBackgroundMixin", "AbstractSelectionListMixin", "EditBoxMixin",
+             "SliderMixin", "ScrollbarMixin", "StringWidgetMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

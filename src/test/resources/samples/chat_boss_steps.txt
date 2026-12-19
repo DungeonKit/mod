@@ -1,0 +1,17 @@
+# The boss lines of floors 1 to 6 that start a new part of the fight, one per row of Run splits after "Boss".
+# source: NoammAddons RunSplits.kt (src/main/kotlin/com/github/noamm9/features/impl/visual/RunSplits.kt): every line's text and speaker
+# synthetic: the colours (as the floor 7 lines in chat_run.txt), and the opening lines' place in front of each floor
+§c[BOSS] Bonzo§r§f: Gratz for making it this far, but I'm basically unbeatable.
+§c[BOSS] Bonzo§r§f: Oh noes, you got me.. what ever will I do?!
+§c[BOSS] Scarf§r§f: This is where the journey ends for you, Adventurers.
+§c[BOSS] Scarf§r§f: Those toys are not strong enough I see.
+§c[BOSS] The Professor§r§f: I was burdened with terrible news recently...
+§c[BOSS] The Professor§r§f: Oh? You found my Guardians' one weakness?
+§c[BOSS] The Professor§r§f: I see. You have forced me to use my ultimate technique.
+§c[BOSS] Thorn§r§f: Welcome Adventurers! I am Thorn, the Spirit! And host of the Vegan Trials!
+§c[BOSS] Thorn§r§f: Dance! Dance with my Spirit animals! And may you perish in a delightful way!
+§c[BOSS] Livid§r§f: Welcome, you've arrived right on time. I am Livid, the Master of Shadows.
+§c[BOSS] Livid§r§f: I respect you for making it to here, but I'll be your undoing.
+§c[BOSS] Sadan§r§f: So you made it all the way here... Now you wish to defy me? Sadan?!
+§c[BOSS] Sadan§r§f: ENOUGH!
+§c[BOSS] Sadan§r§f: You did it. I understand now, you have earned my respect.

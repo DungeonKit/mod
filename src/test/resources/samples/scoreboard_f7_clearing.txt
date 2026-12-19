@@ -1,0 +1,15 @@
+# Floor 7 while clearing. First line is the objective title.
+# source: observed on Hypixel: the floor, "Time Elapsed: §a..", "Cleared: §c..% §8(..)"
+# synthetic: the rest, and the order of the lines
+§e§lSKYBLOCK
+§712/16/26 §8m42CK
+§r
+ §7⏣ §cThe Catacombs §7(F7)🎂
+§r
+Time Elapsed: §a03m 12s
+Cleared: §a45% §8(123)
+§r
+§e[M] §bSteve §a20,481§c❤
+§e[H] §bAlex §a18,002§c❤
+§r
+§ewww.hypixel.net

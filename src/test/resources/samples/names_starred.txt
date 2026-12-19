@@ -1,0 +1,15 @@
+# Dungeon mob name tags. Each line: the raw name tag, a tab, then "KIND|name|health" (health -1 = not shown), or "none" when it must not parse.
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/dungeon/StarMobESP.kt: the star, and "§c❤" at the very end
+# synthetic: everything else (where the star stands, the level, the colours, the numbers, the miniboss tags)
+§6✯ §aZombie Commander §e1.2M§c❤	STARRED|Zombie Commander|1200000
+§8[§7Lv90§8] §6✯ §cSkeleton Master §e512k§f/§a1.2M§c❤	STARRED|Skeleton Master|512000
+§6✯ §cWithermancer §a0§c❤	STARRED|Withermancer|0
+§6✯  §cSuper   Archer	STARRED|Super Archer|-1
+§6✯ §dFel §a250k§c❤	FEL|Fel|250000
+§6✯ §cShadow Assassin §a3.5M§c❤	MINIBOSS|Shadow Assassin|3500000
+§cLost Adventurer §a4M§f/§a4M§c❤	MINIBOSS|Lost Adventurer|4000000
+§c§lAngry Archaeologist §e6.5M§c❤	MINIBOSS|Angry Archaeologist|6500000
+§8[§7Lv80§8] §cCrypt Lurker §a90k§c❤	none
+§cZombie §a1,234§f/§a1,234§c❤	none
+§6✯	none
+§6✯ §a1.2M§c❤	none

@@ -1,0 +1,84 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'org.jetbrains.kotlin.jvm' version "${kotlin_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+base { archivesName = project.archives_base_name }
+
+repositories { mavenCentral() }
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	implementation "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
+
+	testImplementation platform('org.junit:junit-bom:5.11.4')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+	useJUnitPlatform()
+	// DefaultsTableTest reads the Defaults table, so an edit there runs the tests again.
+	inputs.file('docs/DEFAULTS.md').withPropertyName('defaultsTable')
+	// ExampleThemeTest reads the theme format's page and the example pack.
+	inputs.file('docs/THEMES.md').withPropertyName('themesDoc')
+	inputs.dir('docs/example-theme').withPropertyName('exampleTheme')
+}
+
+// Starts the real client (src/gametest). Not part of build: run tools/gametest.sh, which keeps the game off the network.
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'dungeonkit-gametest'
+		enableGameTests = false
+		enableClientGameTests = true
+	}
+}
+
+// The staged run says the lines of the unit tests' samples.
+sourceSets.named('gametest') { resources.srcDir 'src/test/resources' }
+
+loom.mods {
+	dungeonkit { sourceSet sourceSets.main }
+}
+
+// Prepares the launch and writes it to a file for java; tools/gametest.sh starts the game with it. Gradle itself can't run in
+// the script's sandbox: a daemon outside keeps its caches locked.
+tasks.register('prepareClientGameTest') {
+	def run = tasks.named('runClientGameTest')
+	def launch = layout.buildDirectory.file('gametest/launch.args')
+	dependsOn { run.get().taskDependencies.getDependencies(run.get()) }
+	outputs.file launch
+	outputs.upToDateWhen { false }
+	doLast {
+		def r = run.get()
+		// Loom's own argument file has only the classpath, and java reads no file named in another.
+		// One of the sample's party, so that the run has a class of ours.
+		def words = r.allJvmArgs.findAll { !it.startsWith('@') } + ['-cp', r.classpath.asPath, r.mainClass.get(), '--username', 'Alex'] + r.args
+		launch.get().asFile.text = words.collect { '"' + it.toString().replace('\\', '\\\\').replace('"', '\\"') + '"' }.join('\n')
+	}
+}
+
+processResources {
+	inputs.property 'version', project.version
+	filesMatching('fabric.mod.json') { expand 'version': project.version }
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+// Kotlin and Java side by side: src/main/kotlin next to src/main/java, same JVM target.
+kotlin {
+	compilerOptions { jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_25 }
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.encoding = 'UTF-8'
+}

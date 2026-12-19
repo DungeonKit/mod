@@ -1,0 +1,11 @@
+# Master Mode instance before Mort speaks; no timer yet.
+# source: observed on Hypixel: "Cleared: 0% (0)"
+# synthetic: the rest
+SKYBLOCK
+12/16/26 m11AA
+ 
+ ⏣ The Catacombs 👾(M3)
+ 
+Cleared: 0% (0)
+ 
+www.hypixel.net

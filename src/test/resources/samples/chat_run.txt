@@ -1,0 +1,23 @@
+# Dungeon chat lines in run order. N = NoammAddons src/main/kotlin/com/github/noamm9.
+# source: N/utils/dungeons/DungeonListener.kt: Mort, the RIGHT CLICK key line, BLOOD DOOR (with colours), the Watcher's "That will be enough for now." and his last line, the deaths, the floor title
+# source: N/features/impl/visual/RunSplits.kt: the first lines of Maxor and Storm, "Defeated ... in"
+# source: observed on Hypixel: the Mimic call
+# synthetic: "has obtained", "was picked up", the first Watcher line, the third death, EXTRA STATS, Team Score, and all other colours
+§e[NPC] §bMort§f: Here, I found this map when I first entered the dungeon.
+§6Steve §ehas obtained §8Wither Key§e!
+§eA §8Wither Key§e was picked up!
+§e§lRIGHT CLICK §7on §7a §8WITHER door§7 to open it. This key can only be used to open §a1§7 door!
+§cThe §c§lBLOOD DOOR§c has been opened!
+§c[BOSS] The Watcher§r§f: Things feel a little more roomy now, eh?
+§c[BOSS] The Watcher§r§f: That will be enough for now.
+§c[BOSS] The Watcher§r§f: You have proven yourself. You may pass.
+§9Party §8> §b[MVP§c+§b] Steve§f: Mimic Killed!
+§c ☠ §bjeb_ §7was killed by §cWither Skeleton §7and became a ghost§7.
+§c ☠ §7You were killed by §cWither Skeleton§7.
+§c ☠ §7You died and became a ghost§7.
+§c[BOSS] Maxor§r§f: WELL! WELL! WELL! LOOK WHO'S HERE!
+§c[BOSS] Storm§r§f: Pathetic Maxor, just like expected.
+§f                    §r§cThe Catacombs §r§8- §r§eFloor VII
+§f                 §c☠ §eDefeated §cMaxor, Storm, Goldor, and Necron §ein §a06m 12s §d§l(NEW RECORD!)
+§f                         §6> §e§lEXTRA STATS §6<
+§f                 Team Score: §a301 §f(§6§lS+§r§f)

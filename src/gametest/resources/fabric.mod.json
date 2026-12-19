@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "dungeonkit-gametest",
+  "version": "1.0.0",
+  "name": "DungeonKit client game test",
+  "environment": "client",
+  "entrypoints": { "fabric-client-gametest": ["dev.dungeonkit.gametest.DungeonKitGameTest"] },
+  "depends": { "dungeonkit": "*", "fabric-client-gametest-api-v1": "*" }
+}

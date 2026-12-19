@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "name": "Ember",
+  "description": "Vigil's lines with an orange edge and a warmer white.",
+  "extends": "vigil",
+  "panel": {
+    "style": "lines",
+    "corner": "square",
+    "edge": true,
+    "background": "always",
+    "padX": 3,
+    "padY": 2,
+    "lineGap": 0,
+    "bigNumber": 1
+  },
+  "motion": "alerts",
+  "icons": "none",
+  "colours": {
+    "accent": "#FF8A3D",
+    "title": "#FF8A3D",
+    "chatPrefix": "#FF8A3D",
+    "textPrimary": "#FFF4EA",
+    "surface": "#D9140C08"
+  },
+  "defaults": {
+    "starred_mobs.panel": false
+  }
+}

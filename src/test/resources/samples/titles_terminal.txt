@@ -1,0 +1,12 @@
+# F7/M7 terminal container titles, one per line as "<kind>|<title>".
+# source: NoammAddons src/main/kotlin/com/github/noamm9/features/impl/floor7/terminals/impl/*Terminal.kt
+# synthetic: the formatting code in the third title
+IN_ORDER|Click in order!
+STARTS_WITH|What starts with: 'A'?
+STARTS_WITH|§8What starts with: 'S'?
+SELECT_COLOUR|Select all the RED items!
+SELECT_COLOUR|Select all the LIGHT BLUE items!
+SELECT_COLOUR|Select all the SILVER items!
+PANES|Correct all the panes!
+SAME_COLOUR|Change all to same color!
+ON_TIME|Click the button on time!
